@@ -6,7 +6,9 @@ public class Main {
         LivroDAO livro = new LivroDAO();
         EmprestimoDAO emprestado = new EmprestimoDAO();
         emprestado.quantidadeDeUsuariosEmAtraso();
-        //emprestado.quantidadeDeLivrosComUsuario(2);
-        //livro.obterTodos();
+        UsuarioDAO usuario = new UsuarioDAO();
+        usuario.obterTodos();
+        emprestado.quantidadeDeLivrosComUsuario();
+        livro.obterTodos();
     }
 }

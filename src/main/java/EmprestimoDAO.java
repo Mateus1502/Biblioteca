@@ -7,10 +7,10 @@ public class EmprestimoDAO extends BaseDAO {
     LocalDate dataAtual = LocalDate.now();
     Usuario usuario = new Usuario();
     Emprestimo emprestimo = new Emprestimo();
-    public void quantidadeDeLivrosComUsuario(int usuario){
+    public void quantidadeDeLivrosComUsuario(){
         String sql = "SELECT COUNT (*) FROM emprestimo WHERE id_usuario =?";
         try(Connection con = con();PreparedStatement pre = con.prepareStatement(sql);){
-            pre.setInt(1, usuario);
+            pre.setInt(1, usuario.getId());
             ResultSet rs = pre.executeQuery();
 
             int qtd = 0;
